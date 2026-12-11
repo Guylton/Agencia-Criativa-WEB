@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agência Criativa WEB</title>
+    <link rel="stylesheet" href="style.css"
+</head>
+<body>
+    <header>
+        <a href=""#home class="logo">Agência Criativa WEB</a>
+    
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#sobre">Sobre Nós</a></li>
+                <li><a href="#serviços">Serviços</a></li>
+                <li><a href="#depoimentos">Depoimentos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+<main>
+    <section id="home" class="banner">
+        <h1>Bem-vindo à Agência Criativa WEB</h1>
+        <p>Criamos sites rápidos e fáceis de usar, do celular ao computador.</p>
+        <a href="#servicos" class="botao">Conheça nossos serviços</a>
+    </section>
+    <section id="sobre" class="secao">
+        <h2>Sobre Nós</h2>
+        <p>Somos uma agência de design digital que cria sites para pequenos negócios e profissionais autônomos.</p>
+        <p>Valorizamos a comunicação clara, a acessibilidade e o cuidado com os detalhes em cada projeto.</p>
+        <img
+        class="imagem-agencia"
+        src=""https://images.unsplash.com/photo-1717390996865-57d607483101?fit=crop&amp;w=960&amp;h=480&amp;auto=format&amp;q=80"
+        srcset="
+        https://images.unsplash.com/photo-1717390996865-57d607483101?fit=crop&amp;w=480&amp;h=240&amp;auto=format&amp;q=80 480w,
+        https://images.unsplash.com/photo-1717390996865-57d607483101?fit=crop&amp;w=960&amp;h=480&amp;auto=format&amp;q=80 960w,
+        https://images.unsplash.com/photo-1717390996865-57d607483101?fit=crop&amp;w=1440&amp;h=720&amp;auto=format&amp;q=80 1440w
+        "
+        sizes="(max-width: 78em) 90vw, 70rem"
+        width="960"
+        height="480"
+        alt="Mesa de trabalho vista de cima com notebook, teclado e celular"
+        loading="lazy"
+        >
+    </section>
+    <section id="servicos" class="secao">
+        <h2>Serviços</h2>
+
+        <div class="grade-servicos">
+            <article class="servico">
+                <h3>Criação de sites</h3>
+                <p>Sites responsivos para apresentar sua empresa e seus serviços.</p>
+            </article>
+
+            <article class="servico">
+                <h3>Identidade visual</h3>
+                <p>Logos, cores e tipografia que ajudam o público a reconhecer sua marca.</p>
+            </article>
+
+            <article class="servico">
+                <h3>Otimização de sites</h3>
+                <p>Melhorias na velocidade, na navegação e na acessibilidade de sites existentes.</p>
+            </article>
+        </div>
+    </section>
+    <section id="depoimentos" class="secao">
+        <h2>Depoimentos</h2>
+
+        <figure class="depoimento">
+            <blockquote>
+                <p>Agora nossos clientes conseguem achar o cardápio e o endereço pelo celular</p>
+            </blockquote>
+            <figcaption>Marina Lopes, dona de cafeteria</figcaption>
+        </figure>
+
+        <figure class="depoimento">
+            <blockquote>
+                <p>Com o portfólio organizado, ficou mais fácil mostrar meu trabalho e receber pedidos de orçamento.</p>
+            </blockquote>
+            <figcaption>Rafael Costa, fotógrafo</figcaption>
+        </figure>
+    </section>
+    <section id="contato" class="secao">
+        <h2>Contato</h2>
+
+        <address>
+            Rua Palmito, 505, Caxias do Sul, RS<br>
+            Telefone: (54) 0000-0000<br>
+            E-mail: <a href="mailto:contato@agenciacriativa.palmito">contato@agenciacriativa.palmito</a>
+        </address>
+
+        <form id="formulario-contato">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" required>
+
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+
+            <button type="submit" class="botao">Enviar mensagem</button>
+            <p id="status-contato" role="status"></p>
+        </form>
+    </section>
+
+    <script>
+        const formularioContato = document.getElementById('formulario-contato');
+        const statusContato = document.getElementById('status-contato');
+
+        formularioContato.addEventListener('submit', function (evento) {
+            evento.preventDefault();
+            statusContato.textContent = 'Campos validados. Esse formulário é demonstrativo.';
+        });
+    </script>
+</main>
+</body>
+</html>
+

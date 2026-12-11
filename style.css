@@ -1,0 +1,229 @@
+:root{
+    --cor-fundo: #f5f5f5;
+    --cor-texto: #070606;
+    --cor-destaque: #5a5a5a;
+    --cor-superficie: #ffffff;
+}
+
+*{
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    padding: 1rem 5%;
+    background-color: var(--cor-superficie);
+}
+
+.logo {
+    color: var(--cor-destaque);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+nav ul{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.25rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a{
+    color: var(--cor-texto);
+    text-decoration: none;
+}
+
+nav a:hover,
+nav a:focus-visible {
+    color: var(--cor-destaque);
+    text-decoration: underline;    
+}
+
+.banner {
+    min-height: 50vh;
+    padding: 3.5rem 5%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    background-color: #ece7ff;
+    text-align: center;
+}
+
+.banner h1 {
+    max-width: 20ch;
+    margin: 0;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    line-height: 1.1;
+}
+
+.banner p {
+    max-width: 40rem;
+    margin: 0;
+    font-size: 1.125rem;
+}
+
+.botao {
+    display: inline-block;
+    padding: 0.75em 1.25em;
+    border: 0;
+    border-radius: 0.5rem;
+    background-color: var(--cor-destaque);
+    color: var(--cor-superficie);
+    font: inherit;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.botao:hover {
+    background-color: #4325a6;
+}
+
+.secao {
+    width: min(90%, 70rem);
+    margin-inline: auto;
+    padding-block: 3rem;
+}
+
+.secao h2 {
+    margin: 0 0 1rem;
+    font-size: 1.75rem;
+}
+
+.grade-servicos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+    gap: 1.25rem;
+}
+
+.servico {
+    padding: 1.5rem;
+    border: 1px solid #ddd6f3;
+    border-radius: 0.75rem;
+    background-color: var(--cor-superficie);
+}
+
+.servico h3 {
+    margin: 0 0 0.5rem;
+    color: var(--cor-destaque);
+}
+
+.servico p {
+    margin: 0;
+}
+
+.depoimento {
+    margin: 0 0 1rem;
+    padding: 1.25rem 1.5rem;
+    border-inline-start: 0.25rem solid var(--cor-destaque);
+    border-radius: 0.75rem;
+    background-color: var(--cor-superficie);
+}
+
+.depoimento blockquote,
+.depoimento blockquote p{
+    margin: 0;
+}
+
+.depoimento figcaption {
+    margin-top: 0.75rem;
+    font-weight: 700;
+}
+
+#contato address {
+    margin-bottom: 1.5rem;
+    font-style: normal;
+    overflow-wrap: anywhere;
+}
+
+#contato address a {
+    color: var(--cor-destaque);
+}
+
+#formulario-contato {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    max-width: 38rem;
+    padding: 1.5rem;
+    border: 1px solid #ddd6f3;
+    border-radius: 0.75rem;
+    background-color: var(--cor-superficie);
+}
+
+#formulario-contato label {
+    font-weight: 700;
+}
+
+#formulario-contato input,
+#formulario-contato textarea {
+    width: 100%;
+    padding: 0.65rem 0.75rem;
+    border: 1px solid #827b99;
+    border-radius: 0.5rem;
+    color: var(--cor-texto);
+    font: inherit;
+}
+
+#formulario-contato textarea {
+    resize: vertical;
+}
+
+#formulario-contato .botao {
+    align-self: flex-start;
+}
+
+#status-contato {
+    margin: 0;
+    color: var(--cor-destaque);
+}
+
+@media (max-width: 48em) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.75;
+    }
+
+    nav ul {
+        gap: 0.5rem 1rem;
+    }
+
+    nav a {
+        display: block;
+        padding-block: 0.25rem;
+    }
+}
+
+.imagem-agencia {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-top: 1.5rem;
+    border-radius: 0.75rem;
+}
+
+@media (max-width: 32em) {
+    .secao {
+        padding-block: 2rem;
+    }
+
+    #formulario-contato {
+        padding: 1rem;
+    }
+}
