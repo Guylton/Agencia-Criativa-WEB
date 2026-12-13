@@ -17,64 +17,15 @@ body {
     color: var(--cor-texto);
 }
 
-header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 1.5rem;
-    padding: 1rem 5%;
-    background-color: var(--cor-superficie);
+.secao {
+    width: min(90%, 70rem);
+    margin-inline: auto;
+    padding-block: 3rem;
 }
 
-.logo {
-    color: var(--cor-destaque);
-    font-weight: 700;
-    text-decoration: none;
-}
-
-nav ul{
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.75rem 1.25rem;
-    list-style: none;
-    margin: 0;
-    padding: 0;
-}
-
-nav a{
-    color: var(--cor-texto);
-    text-decoration: none;
-}
-
-nav a:hover,
-nav a:focus-visible {
-    color: var(--cor-destaque);
-    text-decoration: underline;    
-}
-
-.banner {
-    min-height: 50vh;
-    padding: 3.5rem 5%;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: 1rem;
-    background-color: #ece7ff;
-    text-align: center;
-}
-
-.banner h1 {
-    max-width: 20ch;
-    margin: 0;
-    font-size: clamp(2rem, 5vw, 3.5rem);
-    line-height: 1.1;
-}
-
-.banner p {
-    max-width: 40rem;
-    margin: 0;
-    font-size: 1.125rem;
+.secao_titulo {
+    margin: 0 0 1rem;
+    font-size: 1.75rem;
 }
 
 .botao {
@@ -94,36 +45,99 @@ nav a:focus-visible {
     background-color: #4325a6;
 }
 
-.secao {
-    width: min(90%, 70rem);
-    margin-inline: auto;
-    padding-block: 3rem;
+.servico,
+.depoimento,
+.formulario {
+    border-radius: 0.75rem;
+    background-color: var(--cor-superficie);
 }
 
-.secao h2 {
-    margin: 0 0 1rem;
-    font-size: 1.75rem;
+.servico,
+.formulario {
+    padding: 1.5rem;
+    border: 1px solid #ddd6f3;
 }
 
-.grade-servicos {
+.cabecalho{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    padding: 1rem 5%;
+    background-color: var(--cor-superficie);
+}
+
+.cabecalho_logo {
+    color: var(--cor-destaque);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.cabecalho_lista{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.25rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.cabecalho_link{
+    color: var(--cor-texto);
+    text-decoration: none;
+}
+
+.cabecalho_link:hover,
+.cabecalho_link:focus-visible {
+    color: var(--cor-destaque);
+    text-decoration: underline;    
+}
+
+.banner {
+    min-height: 50vh;
+    padding: 3.5rem 5%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    background-color: #ece7ff;
+    text-align: center;
+}
+
+.banner_titulo {
+    max-width: 20ch;
+    margin: 0;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    line-height: 1.1;
+}
+
+.banner_texto {
+    max-width: 40rem;
+    margin: 0;
+    font-size: 1.125rem;
+}
+
+.sobre_imagem {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-top: 1.5rem;
+    border-radius: 0.75rem;
+}
+
+.servicos_grade {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
     gap: 1.25rem;
 }
 
-.servico {
-    padding: 1.5rem;
-    border: 1px solid #ddd6f3;
-    border-radius: 0.75rem;
-    background-color: var(--cor-superficie);
-}
-
-.servico h3 {
+.servico_titulo {
     margin: 0 0 0.5rem;
     color: var(--cor-destaque);
 }
 
-.servico p {
+.servico_descricao {
     margin: 0;
 }
 
@@ -131,47 +145,41 @@ nav a:focus-visible {
     margin: 0 0 1rem;
     padding: 1.25rem 1.5rem;
     border-inline-start: 0.25rem solid var(--cor-destaque);
-    border-radius: 0.75rem;
-    background-color: var(--cor-superficie);
-}
+    }
 
-.depoimento blockquote,
-.depoimento blockquote p{
+.depoimento_citacao,
+.depoimento_texto {
     margin: 0;
 }
 
-.depoimento figcaption {
+.depoimento autor {
+    
     margin-top: 0.75rem;
     font-weight: 700;
 }
 
-#contato address {
+.contato_dados {
     margin-bottom: 1.5rem;
     font-style: normal;
     overflow-wrap: anywhere;
 }
 
-#contato address a {
+.contato_link {
     color: var(--cor-destaque);
 }
 
-#formulario-contato {
+.formulario {
     display: flex;
     flex-direction: column;
     gap: 0.75rem;
-    max-width: 38rem;
-    padding: 1.5rem;
-    border: 1px solid #ddd6f3;
-    border-radius: 0.75rem;
-    background-color: var(--cor-superficie);
+    max-width: 38rem;   
 }
 
-#formulario-contato label {
+.formulario_rotulo {
     font-weight: 700;
 }
 
-#formulario-contato input,
-#formulario-contato textarea {
+.formulario_campo {
     width: 100%;
     padding: 0.65rem 0.75rem;
     border: 1px solid #827b99;
@@ -180,42 +188,34 @@ nav a:focus-visible {
     font: inherit;
 }
 
-#formulario-contato textarea {
+.formulario_campo-mensagem {
     resize: vertical;
 }
 
-#formulario-contato .botao {
+.formulario_botao {
     align-self: flex-start;
 }
 
-#status-contato {
+.formulario_status {
     margin: 0;
     color: var(--cor-destaque);
 }
 
 @media (max-width: 48em) {
-    header {
+    .cabecalho {
         flex-direction: column;
         align-items: flex-start;
         gap: 0.75;
     }
 
-    nav ul {
+    .cabecalho_lista {
         gap: 0.5rem 1rem;
     }
 
-    nav a {
+    .cabecalho_link {
         display: block;
         padding-block: 0.25rem;
     }
-}
-
-.imagem-agencia {
-    display: block;
-    width: 100%;
-    height: auto;
-    margin-top: 1.5rem;
-    border-radius: 0.75rem;
 }
 
 @media (max-width: 32em) {
@@ -223,7 +223,7 @@ nav a:focus-visible {
         padding-block: 2rem;
     }
 
-    #formulario-contato {
+    .formulario {
         padding: 1rem;
     }
 }

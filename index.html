@@ -7,32 +7,32 @@
     <link rel="stylesheet" href="style.css"
 </head>
 <body>
-    <header>
-        <a href=""#home class="logo">Agência Criativa WEB</a>
+    <header class="cabecalho">
+        <a href="#home" class="cabecalho_logo">Agência Criativa WEB</a>
     
         <nav>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#sobre">Sobre Nós</a></li>
-                <li><a href="#serviços">Serviços</a></li>
-                <li><a href="#depoimentos">Depoimentos</a></li>
-                <li><a href="#contato">Contato</a></li>
+            <ul class="cabecalho_lista">
+                <li><a href="#home" class="cabecalho_link">Home</a></li>
+                <li><a href="#sobre" class="cabecalho_link">Sobre Nós</a></li>
+                <li><a href="#serviços" class="cabecalho_link">Serviços</a></li>
+                <li><a href="#depoimentos" class="cabecalho_link">Depoimentos</a></li>
+                <li><a href="#contato" class="cabecalho_link">Contato</a></li>
             </ul>
         </nav>
     </header>
 
 <main>
     <section id="home" class="banner">
-        <h1>Bem-vindo à Agência Criativa WEB</h1>
-        <p>Criamos sites rápidos e fáceis de usar, do celular ao computador.</p>
+        <h1 class="banner_titulo">Bem-vindo à Agência Criativa WEB</h1>
+        <p class="banner_texto">Criamos sites rápidos e fáceis de usar, do celular ao computador.</p>
         <a href="#servicos" class="botao">Conheça nossos serviços</a>
     </section>
-    <section id="sobre" class="secao">
-        <h2>Sobre Nós</h2>
+    <section id="sobre" class="secao sobre">
+        <h2 class="secao_titulo">Sobre Nós</h2>
         <p>Somos uma agência de design digital que cria sites para pequenos negócios e profissionais autônomos.</p>
         <p>Valorizamos a comunicação clara, a acessibilidade e o cuidado com os detalhes em cada projeto.</p>
         <img
-        class="imagem-agencia"
+        class="sobre_imagem"
         src=""https://images.unsplash.com/photo-1717390996865-57d607483101?fit=crop&amp;w=960&amp;h=480&amp;auto=format&amp;q=80"
         srcset="
         https://images.unsplash.com/photo-1717390996865-57d607483101?fit=crop&amp;w=480&amp;h=240&amp;auto=format&amp;q=80 480w,
@@ -46,64 +46,64 @@
         loading="lazy"
         >
     </section>
-    <section id="servicos" class="secao">
-        <h2>Serviços</h2>
+    <section id="servicos" class="secao servicos">
+        <h2 class="secao_titulo">Serviços</h2>
 
-        <div class="grade-servicos">
+        <div class="servicos_grade">
             <article class="servico">
-                <h3>Criação de sites</h3>
-                <p>Sites responsivos para apresentar sua empresa e seus serviços.</p>
+                <h3 class="servico_titulo">Criação de sites</h3>
+                <p class="servico_descricao">Sites responsivos para apresentar sua empresa e seus serviços.</p>
             </article>
 
             <article class="servico">
-                <h3>Identidade visual</h3>
-                <p>Logos, cores e tipografia que ajudam o público a reconhecer sua marca.</p>
+                <h3 class="servico_titulo">Identidade visual</h3>
+                <p class="servico_descricao">Logos, cores e tipografia que ajudam o público a reconhecer sua marca.</p>
             </article>
 
             <article class="servico">
-                <h3>Otimização de sites</h3>
-                <p>Melhorias na velocidade, na navegação e na acessibilidade de sites existentes.</p>
+                <h3 class="servico_titulo">Otimização de sites</h3>
+                <p class="servico_descricao">Melhorias na velocidade, na navegação e na acessibilidade de sites existentes.</p>
             </article>
         </div>
     </section>
     <section id="depoimentos" class="secao">
-        <h2>Depoimentos</h2>
+        <h2 class="secao_titulo">Depoimentos</h2>
 
         <figure class="depoimento">
-            <blockquote>
-                <p>Agora nossos clientes conseguem achar o cardápio e o endereço pelo celular</p>
+            <blockquote class="depoimento_citacao">
+                <p class="depoimento_texto">Agora nossos clientes conseguem achar o cardápio e o endereço pelo celular</p>
             </blockquote>
-            <figcaption>Marina Lopes, dona de cafeteria</figcaption>
+            <figcaption class="depoimento_autor">Marina Lopes, dona de cafeteria</figcaption>
         </figure>
 
         <figure class="depoimento">
-            <blockquote>
-                <p>Com o portfólio organizado, ficou mais fácil mostrar meu trabalho e receber pedidos de orçamento.</p>
+            <blockquote class="depoimento_citacao">
+                <p class="depoimento_texto">Com o portfólio organizado, ficou mais fácil mostrar meu trabalho e receber pedidos de orçamento.</p>
             </blockquote>
-            <figcaption>Rafael Costa, fotógrafo</figcaption>
+            <figcaption class="depoimento_autor">Rafael Costa, fotógrafo</figcaption>
         </figure>
     </section>
-    <section id="contato" class="secao">
-        <h2>Contato</h2>
+    <section id="contato" class="secao contato">
+        <h2 class="secao_titulo">Contato</h2>
 
-        <address>
+        <address class="contato_dados">
             Rua Palmito, 505, Caxias do Sul, RS<br>
             Telefone: (54) 0000-0000<br>
-            E-mail: <a href="mailto:contato@agenciacriativa.palmito">contato@agenciacriativa.palmito</a>
+            E-mail: <a class="contato_link" href="mailto:contato@agenciacriativa.palmito">contato@agenciacriativa.palmito</a>
         </address>
 
-        <form id="formulario-contato">
-            <label for="nome">Nome</label>
-            <input type="text" id="nome" name="nome" required>
+        <form id="formulario-contato" class="formulario">
+            <label for="nome" class="formulario_rotulo">Nome</label>
+            <input type="text" id="nome" name="nome" class="formulario_contato" required>
 
-            <label for="email">E-mail</label>
-            <input type="email" id="email" name="email" required>
+            <label for="email" class="formulario_rotulo">E-mail</label>
+            <input type="email" id="email" name="email" class="formulario_contato" required>
 
-            <label for="mensagem">Mensagem</label>
-            <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+            <label for="mensagem" class="formulario_rotulo">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="5" class="formulario_campo formulario_campo-mensagem" required></textarea>
 
-            <button type="submit" class="botao">Enviar mensagem</button>
-            <p id="status-contato" role="status"></p>
+            <button type="submit" class="botao formulario_botao">Enviar mensagem</button>
+            <p id="status-contato" class="formulario_status" role="status"></p>
         </form>
     </section>
 
