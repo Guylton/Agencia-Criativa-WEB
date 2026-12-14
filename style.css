@@ -23,7 +23,7 @@ body {
     padding-block: 3rem;
 }
 
-.secao_titulo {
+.secao__titulo {
     margin: 0 0 1rem;
     font-size: 1.75rem;
 }
@@ -67,13 +67,13 @@ body {
     background-color: var(--cor-superficie);
 }
 
-.cabecalho_logo {
+.cabecalho__logo {
     color: var(--cor-destaque);
     font-weight: 700;
     text-decoration: none;
 }
 
-.cabecalho_lista{
+.cabecalho__lista{
     display: flex;
     flex-wrap: wrap;
     gap: 0.75rem 1.25rem;
@@ -82,13 +82,13 @@ body {
     padding: 0;
 }
 
-.cabecalho_link{
+.cabecalho__link{
     color: var(--cor-texto);
     text-decoration: none;
 }
 
-.cabecalho_link:hover,
-.cabecalho_link:focus-visible {
+.cabecalho__link:hover,
+.cabecalho__link:focus-visible {
     color: var(--cor-destaque);
     text-decoration: underline;    
 }
@@ -105,20 +105,20 @@ body {
     text-align: center;
 }
 
-.banner_titulo {
+.banner__titulo {
     max-width: 20ch;
     margin: 0;
     font-size: clamp(2rem, 5vw, 3.5rem);
     line-height: 1.1;
 }
 
-.banner_texto {
+.banner__texto {
     max-width: 40rem;
     margin: 0;
     font-size: 1.125rem;
 }
 
-.sobre_imagem {
+.sobre__imagem {
     display: block;
     width: 100%;
     height: auto;
@@ -126,18 +126,18 @@ body {
     border-radius: 0.75rem;
 }
 
-.servicos_grade {
+.servicos__grade {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
     gap: 1.25rem;
 }
 
-.servico_titulo {
+.servico__titulo {
     margin: 0 0 0.5rem;
     color: var(--cor-destaque);
 }
 
-.servico_descricao {
+.servico__descricao {
     margin: 0;
 }
 
@@ -147,24 +147,24 @@ body {
     border-inline-start: 0.25rem solid var(--cor-destaque);
     }
 
-.depoimento_citacao,
-.depoimento_texto {
+.depoimento__citacao,
+.depoimento__texto {
     margin: 0;
 }
 
-.depoimento autor {
+.depoimento__autor {
     
     margin-top: 0.75rem;
     font-weight: 700;
 }
 
-.contato_dados {
+.contato__dados {
     margin-bottom: 1.5rem;
     font-style: normal;
     overflow-wrap: anywhere;
 }
 
-.contato_link {
+.contato__link {
     color: var(--cor-destaque);
 }
 
@@ -175,11 +175,11 @@ body {
     max-width: 38rem;   
 }
 
-.formulario_rotulo {
+.formulario__rotulo {
     font-weight: 700;
 }
 
-.formulario_campo {
+.formulario__campo {
     width: 100%;
     padding: 0.65rem 0.75rem;
     border: 1px solid #827b99;
@@ -188,15 +188,15 @@ body {
     font: inherit;
 }
 
-.formulario_campo-mensagem {
+.formulario__campo--mensagem {
     resize: vertical;
 }
 
-.formulario_botao {
+.formulario__botao {
     align-self: flex-start;
 }
 
-.formulario_status {
+.formulario__status {
     margin: 0;
     color: var(--cor-destaque);
 }
@@ -205,14 +205,14 @@ body {
     .cabecalho {
         flex-direction: column;
         align-items: flex-start;
-        gap: 0.75;
+        gap: 0.75rem;
     }
 
-    .cabecalho_lista {
+    .cabecalho__lista {
         gap: 0.5rem 1rem;
     }
 
-    .cabecalho_link {
+    .cabecalho__link {
         display: block;
         padding-block: 0.25rem;
     }
