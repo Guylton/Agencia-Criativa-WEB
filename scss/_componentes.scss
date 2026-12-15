@@ -1,0 +1,108 @@
+@use "variaveis";
+@use "mixins";
+.botao {
+    display: inline-block;
+    padding: 0.75em 1.25em;
+    border: 0;
+    border-radius: 0.5rem;
+    background-color: variaveis.$cor-destaque;
+    color: variaveis.$cor-superficie;
+    font: inherit;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+
+&:hover {
+    background-color: #341b86;
+}
+}
+
+.servico,
+.depoimento
+.formulario {
+    border-radius: 0.75rem;
+    background-color: variaveis.$cor-superficie;
+}
+
+.servico,
+.formulario {
+    padding: variaveis.$espacamento-base;
+    border: 1px solid #f3d6d6;
+}
+
+.serviço {
+    &__titulo {
+        margin: 0 0 0.5rem;
+        color: variaveis.$cor-destaque;
+    }
+
+    &__descrição {
+        margin: 0;
+    }
+}
+
+.depoimento {
+    margin: 0 0 1rem;
+    padding: 1.25rem variaveis.$espacamento-base;
+    border-inline-start: 0.25rem solid variaveis.$cor-destaque;
+
+    &__citacao,
+    &__texto {
+        margin: 0;
+    }
+
+    &__autor {
+        margin-top: variaveis.$espacamento-base * 0.5;
+        font-weight: 700;
+    }
+}
+
+.contato {
+    &__dados {
+        margin-bottom: variaveis.$espacamento-base;
+        font-style: normal;
+        overflow-wrap: anywhere;
+    }
+
+    &__link {
+        color: variaveis.$cor-destaque;
+    }
+}
+
+.formulario {
+    @include mixins.flex-coluna(variaveis.$espacamento-base * 0.5);
+    max-width: 38rem;
+
+&__rotulo {
+    font-weight: 700;
+}
+
+&__campo {
+    width: 100%;
+    padding: 0.65rem 0.75rem;
+    border: 1px solid #aea2d6;
+    border-radius: 0.5rem;
+    color: variaveis.$cor-texto;
+    font: inherit;
+
+    &--mensagem {
+        resize: vertical;
+    }
+}
+
+&__botao {
+    align-self: flex-start;
+}
+
+&__status {
+    margin: 0;
+    color: variaveis.$cor-destaque;
+}
+}
+
+@include mixins.tela-ate(32em) {
+    .formulario {
+        padding: 1rem;
+    }
+}
+

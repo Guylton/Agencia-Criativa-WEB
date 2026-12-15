@@ -1,0 +1,110 @@
+@use "variaveis";
+@use "mixins";
+
+.secao {
+    width: min(90%, 70rem);
+    margin-inline: auto;
+    padding-block: variaveis.$espacamento-base * 2;
+
+    &__titulo {
+        margin: 0 0 1rem;
+        font-size: 1.75rem;
+    }
+}
+
+.cabecalho {
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: variaveis.$espacamento-base;
+padding: 1rem 5%;
+background-color: variaveis.$cor-superficie;
+
+    &__logo {
+        color: variaveis.$cor-destaque;
+        font-weight: 700;
+        text-decoration: none;
+    }
+
+    &__lista {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem 1.25rem;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+    }
+
+    &__link {
+        color: variaveis.$cor-texto;
+        text-decoration: none;
+
+        &:hover,
+        &:focus-visible {
+            color: variaveis.$cor-destaque;
+            text-decoration: underline;
+        }
+    }
+}
+
+.banner {
+    @include mixins.flex-coluna(1rem);
+    min-height: 50vh;
+    padding: 3.5rem 5%;
+    justify-content: center;
+    align-items: center;
+    background-color: #faf3ff;
+    text-align: center;
+
+
+&__titulo {
+    max-width: 20ch;
+    margin: 0;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    line-height: 1.1;
+}
+
+&__texto {
+    max-width: 40rem;
+    margin: 0;
+    font-size: 1.125rem;
+}
+}
+
+.sobre__imagem {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-top: variaveis.$espacamento-base;
+    border-radius: 0.75rem;
+}
+
+.servicos__grade {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+    gap: 1.25rem;
+}
+
+@include mixins.tela-ate(48em) {
+    .cabecalho {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: variaveis.$espacamento-base * 0.5;
+    }
+
+    .cabecalho__lista {
+        gap: 0.5 1rem;
+    }
+
+    .cabecalho__link {
+        display: block;
+        padding-block: 0.25rem;
+    }
+}
+
+@include mixins.tela-ate(32em) {
+    .secao {
+        padding-block: 2rem;
+    }
+}
+
